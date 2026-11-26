@@ -1,0 +1,8 @@
+{"at": 1, "kind": "add_column", "schema": 2, "column": "basis", "pos": 9}
+{"at": 2, "kind": "old_write", "id": "o", "row": "I3", "office": "south", "action": "insert", "note": "首次提交"}
+{"at": 3, "kind": "enable_write_rule", "id": "basis-approved", "allowed": "accepted_basis"}
+{"at": 4, "kind": "new_write", "id": "d", "row": "I3", "basis": "verified-order"}
+{"at": 5, "kind": "new_write", "id": "f", "row": "I2", "basis": "revisit-policy"}
+{"at": 6, "kind": "new_write", "id": "h", "row": "I1", "basis": "north-new"}
+{"at": 7, "kind": "validation_begin", "id": "clean"}
+{"at": 8, "kind": "validation_finish", "id": "clean"}

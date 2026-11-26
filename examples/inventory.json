@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "position": 8,
+  "inspection": [
+    {
+      "id": "I1",
+      "office": "north",
+      "created": 4,
+      "revision": 1,
+      "note": "初检"
+    },
+    {
+      "id": "I2",
+      "office": "south",
+      "created": 7,
+      "revision": 2,
+      "note": "回访"
+    }
+  ],
+  "defaults": [
+    {
+      "office": "north",
+      "start": 0,
+      "end": 9,
+      "value": "legacy-plan"
+    },
+    {
+      "office": "north",
+      "start": 9,
+      "end": null,
+      "value": "north-new"
+    },
+    {
+      "office": "south",
+      "start": 0,
+      "end": null,
+      "value": "not-classified"
+    }
+  ],
+  "accepted_basis": [
+    "north-new",
+    "verified-order",
+    "revisit-policy"
+  ]
+}

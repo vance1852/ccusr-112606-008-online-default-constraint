@@ -1,0 +1,14 @@
+{"at": 1, "kind": "read_begin", "id": "r-old", "schema": 1}
+{"at": 2, "kind": "add_column", "schema": 2, "column": "basis", "pos": 9}
+{"at": 3, "kind": "old_write", "id": "old-create", "row": "I3", "office": "north", "action": "insert", "note": "临时抽检"}
+{"at": 4, "kind": "enable_write_rule", "id": "basis-approved", "allowed": "accepted_basis"}
+{"at": 5, "kind": "validation_begin", "id": "scan"}
+{"at": 6, "kind": "backfill_prepare", "job": "p1", "row": "I1", "expected": 1, "basis": "verified-order", "approved": true}
+{"at": 7, "kind": "new_write", "id": "n1", "row": "I1", "basis": "revisit-policy", "expected": 1}
+{"at": 8, "kind": "old_write", "id": "n2", "row": "I1", "action": "update", "note": "附更正说明"}
+{"at": 9, "kind": "backfill_commit", "job": "p1"}
+{"at": 10, "kind": "new_write", "id": "null", "row": "I3", "basis": null}
+{"at": 11, "kind": "restart"}
+{"at": 12, "kind": "read", "id": "r-old"}
+{"at": 13, "kind": "validation_finish", "id": "scan"}
+{"at": 14, "kind": "read_current", "row": "I2"}
